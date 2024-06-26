@@ -50,10 +50,10 @@ Bienvenido a faf # Definición de Tecnologías para el Desarrollo de la Aplicaci
 - **Rendimiento:** Altamente eficiente en términos de rendimiento.
 
 **Tecnología Elegida:** Vite.js
-**Justificación:**
+**Justificación:** Nos ayuda a la creacion y administracion de proyectos de manera mas eficiente para el desarrollador. Logrando levantar rapidamente aun servidor web y actualizando cambios de forma instantanea. 
 
 **Tecnología Elegida:** PrimeVue
-**Justificación:**
+**Justificación:** Elegimos esta libreria de componentes UI debido a su facilidad de uso para reutilizacion de componentes. 
 
 ## Resumen de Tecnologías
 
