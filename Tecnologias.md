@@ -6,10 +6,7 @@ Bienvenido a faf # Definición de Tecnologías para el Desarrollo de la Aplicaci
 
 **Tecnología Elegida:** MySQL
 
-**Justificación:**
-- **Compatibilidad:** 
-- **Confiabilidad:** 
-- **Características Avanzadas:** 
+**Justificación:** Nuestro modelo de datos ya se encuentra estructurado sin posibilidad al cambio y muchos datos estan relacionados. Ademas el equipo se encuentra familiarizado con dicha tecnoligia. 
 
 ### Lenguaje
 
