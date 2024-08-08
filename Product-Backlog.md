@@ -5,12 +5,18 @@ Criterios de aceptación:
 - La contraseña no se debería mostrar
 - El nombre de usuario no podrá ser menor a 4 caracteres
 
+### COMO Administradir QUIERO llenar un formulario con mis datos y presionar un botón PARA acceder a la vista principal 
+Criterios de aceptación:
+- Si los datos no son válidos, se deberá indicar el error "Usuario y/o contraseña inválidos. Intente nuevamente"
+- La contraseña no se debería mostrar
+- El nombre de usuario no podrá ser menor a 4 caracteres
+
 ### COMO Administrador QUIERO agregar un nuevo quipo PARA que esté disponible al momento de generar un cruce
 Criterios de aceptación:
 - Se debe poder ingresar los datos del equipo: nombre y escudo que lo identifica.
 - Si el equipo ya existe, se debe notificar con un mensaje de error "El equipo ya existe" (dato a validar: nombre).
 - El nombre del equipo no debe contener caracteres inválidos (Ej: #,$,@,?,etc), se debe notificar con un mensaje de error "Carácter no valido"
-- Si los datos son validos el equipo se cargara a la base de datos y se notificara al usuario con un mensaje de validación "Carga de exitosa"
+- Si los datos son validos el equipo se cargara a la base de datos y se notificara al usuario con un mensaje de validación "Carga exitosa"
 - Una vez realizada la carga exitosa se deben habilitar las categorías correspondientes.
 
 ### COMO Administrador QUIERO que se generen las categorías necesarias PARA que se habilite en cada equipo
@@ -20,7 +26,16 @@ Criterios de aceptación:
 - Se deben habilitar en total 5 categorías las cuales precedan a la "categoría más actual" (Ejemplo: Año actual=2024, categorías habilitadas=2019-2018-2017-2016-2015)
 - Cada categoría debe estar disponible para cada equipo dentro de la base de datos.
 
-### COMO Administrador QUIERO agregar un jugador a una categoría de un equipo PARA tener un seguimiento de sus posibles sanciones.
+### COMO Administrador QUIERO agregar un jugador a una categoría de un equipo PARA tener un seguimiento de sus posibles sanciones
+Criterios de aceptación:
+- Se debe poder ingresar los datos del jugador: nombre y apellido.
+- Si el jugador ya existe, se debe notificar con un mensaje de error "El jugador ya existe" (dato a validar: nombre y apellido).
+- El nombre del jugador no debe contener caracteres inválidos (Ej: #,$,@,?,etc), se debe notificar con un mensaje de error "Carácter no valido".
+- Si los datos son validos el jugador se cargara a la base de datos y se notificara al usuario con un mensaje de validación "Carga exitosa".
+- Una vez realizada la carga se debe asignar al jugador el estado "habilitado".
+
+### COMO Administrador QUIERO visualizar un listado de todos los equipos existentes PARA poder añadir jugadores.
+
 
 ### COMO Administrador QUIERO cargar un cruce entre dos clubes PARA que los usuarios vean los próximos partidos 
 
