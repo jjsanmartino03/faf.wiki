@@ -34,7 +34,11 @@ Criterios de aceptación:
 - Si los datos son validos el jugador se cargara a la base de datos y se notificara al usuario con un mensaje de validación "Carga exitosa".
 - Una vez realizada la carga se debe asignar al jugador el estado "habilitado".
 
-### COMO Administrador QUIERO visualizar un listado de todos los equipos existentes PARA poder añadir jugadores.
+### COMO Administrador QUIERO visualizar un listado de equipos existentes PARA poder generar cruces o editar alguno de sus datos
+Criterios de aceptación:
+- Se recuperan los equipos existentes en la base de datos. En caso de no poder realizar la búsqueda en la base de datos o no existan equipos, se devuelve un mensaje de "No se encontraron equipos".
+- Se enlistan los equipos recuperados en una vista ordenados alfabéticamente ascendente uno debajo del otro.
+- Se accederá a esta funcionalidad cuando se quiera editar los datos de un equipo como también si se desea crear un cruce.
 
 
 ### COMO Administrador QUIERO cargar un cruce entre dos clubes PARA que los usuarios vean los próximos partidos 
