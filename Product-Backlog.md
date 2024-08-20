@@ -41,12 +41,9 @@ Criterios de aceptación:
 - Se accederá a esta funcionalidad cuando se quiera editar los datos de un equipo como también si se desea crear un cruce.
 
 
-### COMO Administrador QUIERO cargar un cruce entre dos clubes PARA que los usuarios vean los próximos partidos 
 
- 
-
-### COMO delegado QUIERO ver los partidos en la sección principal para saber contra quien juego en las próximas fechas y ver el estado de validaciones:
-Criterios de aceptación:
+- COMO Administrador QUIERO cargar un cruce entre dos clubes PARA que los usuarios vean los próximos partidos 
+- COMO delegado QUIERO ver los partidos en la sección principal para saber contra quien juego en las próximas fechas y ver el estado de validaciones
 - COMO delegado QUIERO subir una foto nítida PARA que valide que los jugadores estén habilitados para jugar el partido. 
 - COMO Administrador QUIERO visualizar un listado de cruces entre diferentes equipos PARA visualizar de forma rápida todos los encuentros. 
 - COMO administrador QUIERO cargar fotos de los jugadores de cada categoría de cada club PARA poder realizar las validaciones de rostro 
