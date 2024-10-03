@@ -40,15 +40,54 @@ Criterios de aceptación:
 - Se enlistan los equipos recuperados en una vista ordenados alfabéticamente ascendente uno debajo del otro.
 - Se accederá a esta funcionalidad cuando se quiera editar los datos de un equipo como también si se desea crear un cruce.
 
+### COMO Administrador QUIERO cargar un cruce entre dos clubes PARA que los usuarios vean los próximos partidos
+Criterios de aceptación:
+- Se deben poder seleccionar 2 equipos para generar el cruce.
+- Se debe indicar la fecha del cruce.
+- Se debe poder confirma el cruce. 
+- El sistema generará un id para el cruce creado.
+- Una vez creado el cruce de deben generar partidos de dicho cruce con las categorías habitadas.
+- Se debe indicar al usuario un mensaje de "carga exitosa" al crear el cruce.
 
+### COMO delegado QUIERO ver los cruces en la sección principal PARA concer los partidos existentes:
+Criterios de aceptación:
+- Se recuperan los cruces existentes en la base de datos. En caso de no poder hacerlo, o no encontrar cruces, se devuelve un mensaje que notifica al usuario que no se encuentra cruces.
+- Se enlistan los cruces recuperados, uno debajo del otro.
+- Si se selecciona un cruce, se muestran los partidos correspondientes a cada categoría y su respectivo estado de validación.
+
+### COMO Administrador QUIERO ver los partidos en la sección principal PARA concer los cruces existentes.ver los cruces en la sección principal PARA conocer los partidos existentes:
+Criterios de aceptación:
+Criterios de aceptación:
+- Se recuperan los cruces existentes en la base de datos. En caso de no poder hacerlo, o no encontrar cruces, se devuelve un mensaje que notifica al usuario que no se encuentra cruces.
+- Se enlistan los cruces recuperados, uno debajo del otro.
+- Si se selecciona un cruce, se muestran los partidos correspondientes a cada categoría y su respectivo estado de validación.
+
+### COMO delegado QUIERO subir una foto del equipo PARA validar la habilitación de los jugadores.
+Criterios de aceptación:
+- Se permite cargar una foto.
+- Se evalúa dicha foto en búsqueda de rostros.
+- Si no se detectan rostros, se rechaza la foto.
+- Si detecta rostros, se evalúa que correspondan a los jugadores del partido correspondientes.
+- Una vez identificado los jugadores, se evalúa que se encuentren en estado habilitado para jugar.
+- Cualquier estado de los jugadores, se notificará.
+
+### COMO administrador QUIERO cargar fotos de los jugadores de una categoría de un club PARA poder realizar las validaciones de rostro posteriormente.
+Criterios de aceptación:
+- Se debe permitir cargar una o más fotos del jugador seleccionado.
+- Las fotos se deben codificar en formato .dat
+- Dichos archivos se guardarán en la base de datos.
+- Se notificará al usuario que la carga se completó.
+
+
+***
 
 - COMO Administrador QUIERO cargar un cruce entre dos clubes PARA que los usuarios vean los próximos partidos 
 - COMO delegado QUIERO ver los partidos en la sección principal para saber contra quien juego en las próximas fechas y ver el estado de validaciones
 - COMO delegado QUIERO subir una foto nítida PARA que valide que los jugadores estén habilitados para jugar el partido. 
 - COMO Administrador QUIERO visualizar un listado de cruces entre diferentes equipos PARA visualizar de forma rápida todos los encuentros. 
 - COMO administrador QUIERO cargar fotos de los jugadores de cada categoría de cada club PARA poder realizar las validaciones de rostro 
-- COMO Administrador QUIERO visualizar las categorías de un equipo PARA encontrar más rápido los jugadores de cada encuentro. 
-
+- COMO Administrador QUIERO visualizar las categorías de un equipo PARA encontrar más rápido los jugadores de cada encuentro.
+ 
 - COMO Administrador QUIERO visualizar los jugadores no reconocidos de una foto PARA validar si están o no habilitados para jugar 
 
 - COMO Administrador QUIERO tocar un checkbox PARA habilitar o inhabilitar a un jugador sancionado 
